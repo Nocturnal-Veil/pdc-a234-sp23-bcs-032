@@ -1,0 +1,33 @@
+PART IV: CLOUD VS EDGE TIMING NOTES
+Roll: SP23-BCS-032
+Program: cpu_blur.c (5x5 box blur, OpenMP, 4096x4096 image.raw)
+Compile: gcc -O3 -fopenmp cpu_blur.c -o cpu_blur
+
+EDGE DEVICE
+Machine: my laptop, Linux via WSL2 (Ubuntu)
+Threads used: 12
+Run 1 compute_seconds: 0.185
+Run 2 compute_seconds: 0.202
+Run 3 compute_seconds: 0.169
+Average compute_seconds: 0.185
+Checksum: 2114460870
+Data transfer time: 0 s (data already local)
+Total edge time: 0.185 s
+
+CLOUD VM
+Provider: <fill in>
+Instance type: <fill in>
+vCPUs / threads used: <fill in>
+Run 1 compute_seconds: <fill in>
+Run 2 compute_seconds: <fill in>
+Run 3 compute_seconds: <fill in>
+Average compute_seconds: <fill in>
+Checksum: <must be 2114460870>
+
+DATA TRANSFER (scp image.raw, 16 MB, to the VM)
+scp real time: <fill in>
+TOTAL CLOUD TIME
+compute + transfer = <fill in>
+
+OBSERVATIONS
+<fill in after the cloud run>

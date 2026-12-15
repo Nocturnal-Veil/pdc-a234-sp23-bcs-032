@@ -1,0 +1,2 @@
+baseline:  4.82s  103,785 lines/s
+pipeline:  3.49s  143,355 lines/s

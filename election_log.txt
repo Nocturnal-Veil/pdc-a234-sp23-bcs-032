@@ -1,0 +1,208 @@
+19:33:57.414 node4 started on port 9004
+19:33:57.414 node1 started on port 9001
+19:33:57.417 node2 started on port 9002
+19:33:57.427 node0 started on port 9000
+19:33:57.429 node3 started on port 9003
+19:34:03.428 node1 ELECTION started
+19:34:03.431 node2 ELECTION started
+19:34:03.435 node1 SEND ELECTION -> node2
+19:34:03.439 node4 I AM LEADER (no higher node answered)
+19:34:03.442 node0 ELECTION started
+19:34:03.443 node2 SEND ELECTION -> node3
+19:34:03.443 node3 ELECTION started
+19:34:03.459 node4 SEND COORDINATOR -> node0
+19:34:03.462 node0 SEND ELECTION -> node1
+19:34:03.464 node3 SEND ELECTION -> node4
+19:34:03.840 node4 RECV ELECTION <- node3
+19:34:03.840 node3 RECV ELECTION <- node2
+4
+19:34:03.840 node1 RECV ELECTION <- node0
+19:34:03.848 node0 leader is now node4
+19:34:03.849 node4 SEND OK -> node3
+19:34:03.850 node1 SEND OK -> node0
+19:34:03.849 node2 SEND OK -> node1
+19:34:03.878 node2 RECV OK <- node3
+19:34:03.879 node1 RECV OK <- node2
+19:34:03.862 node4 ELECTION started
+19:34:03.878 node4 SEND COORDINATOR -> node1
+19:34:03.891 node1 SEND ELECTION -> node3
+19:34:03.891 node2 SEND ELECTION -> node4
+19:34:03.892 node0 SEND ELECTION -> node2
+19:34:03.892 node4 I AM LEADER (no higher node answered)
+19:34:03.904 node4 SEND COORDINATOR -> node0
+19:34:03.906 node1 RECV COORDINATOR <- node4
+19:34:03.914 node1 leader is now node4
+19:34:03.915 node3 RECV ELECTION <- node1
+19:34:03.925 node3 SEND OK -> node1
+19:34:03.926 node4 SEND COORDINATOR -> node2
+19:34:03.929 node4 RECV ELECTION <- node2
+19:34:03.931 node2 RECV ELECTION <- node0
+19:34:03.930 node0 RECV COORDINATOR <- node4
+19:34:03.942 node2 SEND OK -> node0
+19:34:03.942 node0 leader is now node4
+19:34:03.942 node2 RECV COORDINATOR <- node4
+19:34:03.950 node4 SEND OK -> node2
+19:34:03.951 node1 RECV OK <- node3
+19:34:03.959 node4 SEND COORDINATOR -> node1
+19:34:03.963 node1 SEND ELECTION -> node4
+19:34:03.967 node2 leader is now node4
+19:34:03.968 node2 ELECTION started
+19:34:03.978 node1 RECV COORDINATOR <- node4
+19:34:03.982 node0 SEND ELECTION -> node3
+3
+19:34:03.989 node4 ELECTION started
+19:34:03.990 node2 RECV OK <- node4
+19:34:03.993 node1 leader is now node4
+19:34:03.998 node2 SEND ELECTION -> node3
+19:34:04.004 node4 I AM LEADER (no higher node answered)
+19:34:04.007 node3 RECV COORDINATOR <- node4
+19:34:04.004 node4 RECV ELECTION <- node1
+19:34:04.011 node4 SEND COORDINATOR -> node2
+19:34:04.020 node4 SEND COORDINATOR -> node0
+19:34:04.020 node3 leader is now node4
+19:34:04.023 node3 RECV ELECTION <- node0
+19:34:04.032 node4 SEND OK -> node1
+19:34:04.036 node3 RECV ELECTION <- node2
+19:34:04.049 node3 SEND OK -> node2
+19:34:04.049 node3 SEND OK -> node0
+19:34:04.053 node0 RECV COORDINATOR <- node4
+19:34:04.054 node2 RECV COORDINATOR <- node4
+19:34:04.062 node4 ELECTION started
+19:34:04.064 node1 RECV OK <- node4
+19:34:04.064 node0 leader is now node4
+19:34:04.071 node2 leader is now node4
+19:34:04.077 node4 I AM LEADER (no higher node answered)
+19:34:04.077 node3 ELECTION started
+19:34:04.079 node2 RECV OK <- node3
+19:34:04.083 node4 SEND COORDINATOR -> node1
+19:34:04.090 node4 SEND COORDINATOR -> node3
+19:34:04.093 node3 SEND ELECTION -> node4
+19:34:04.094 node0 RECV OK <- node3
+19:34:04.096 node4 SEND COORDINATOR -> node0
+19:34:04.100 node2 SEND ELECTION -> node4
+19:34:04.105 node0 SEND ELECTION -> node4
+19:34:04.122 node1 RECV COORDINATOR <- node4
+19:34:04.123 node4 RECV ELECTION <- node3
+19:34:04.136 node3 RECV COORDINATOR <- node4
+19:34:04.136 node4 RECV ELECTION <- node2
+19:34:04.142 node1 leader is now node4
+19:34:04.150 node4 SEND OK -> node3
+19:34:04.151 node3 leader is now node4
+19:34:04.151 node4 RECV ELECTION <- node0
+19:34:04.162 node4 SEND COORDINATOR -> node2
+19:34:04.164 node0 RECV COORDINATOR <- node4
+19:34:04.168 node4 SEND OK -> node2
+19:34:04.176 node0 leader is now node4
+19:34:04.184 node4 SEND COORDINATOR -> node1
+19:34:04.186 node4 SEND OK -> node0
+19:34:04.187 node3 RECV OK <- node4
+19:34:04.186 node4 ELECTION started
+19:34:04.189 node2 RECV COORDINATOR <- node4
+19:34:04.198 node2 leader is now node4
+19:34:04.198 node1 RECV COORDINATOR <- node4
+19:34:04.207 node1 leader is now node4
+19:34:04.208 node4 SEND COORDINATOR -> node3
+19:34:04.208 node2 RECV OK <- node4
+19:34:04.219 node4 I AM LEADER (no higher node answered)
+19:34:04.221 node0 RECV OK <- node4
+19:34:04.219 node4 ELECTION started
+19:34:04.224 node4 SEND COORDINATOR -> node2
+19:34:04.240 node4 SEND COORDINATOR -> node0
+19:34:04.241 node3 RECV COORDINATOR <- node4
+19:34:04.249 node4 I AM LEADER (no higher node answered)
+19:34:04.253 node4 SEND COORDINATOR -> node0
+19:34:04.253 node3 leader is now node4
+19:34:04.256 node2 RECV COORDINATOR <- node4
+19:34:04.261 node0 RECV COORDINATOR <- node4
+19:34:04.263 node2 leader is now node4
+19:34:04.270 node0 leader is now node4
+19:34:04.273 node4 SEND COORDINATOR -> node3
+19:34:04.274 node0 RECV COORDINATOR <- node4
+19:34:04.285 node4 SEND COORDINATOR -> node1
+19:34:04.293 node0 leader is now node4
+19:34:04.296 node3 RECV COORDINATOR <- node4
+19:34:04.301 node4 SEND COORDINATOR -> node1
+19:34:04.306 node3 leader is now node4
+19:34:04.307 node1 RECV COORDINATOR <- node4
+19:34:04.319 node1 leader is now node4
+19:34:04.320 node1 RECV COORDINATOR <- node4
+19:34:04.332 node4 SEND COORDINATOR -> node2
+19:34:04.343 node1 leader is now node4
+19:34:04.357 node4 SEND COORDINATOR -> node2
+19:34:04.357 node2 RECV COORDINATOR <- node4
+19:34:04.369 node2 leader is now node4
+19:34:04.379 node2 RECV COORDINATOR <- node4
+19:34:04.389 node2 leader is now node4
+19:34:04.398 node3 RECV COORDINATOR <- node4
+19:34:04.408 node3 leader is now node4
+19:34:04.425 node3 RECV COORDINATOR <- node4
+19:34:04.430 node3 leader is now node4
+19:36:38.235 node3 HEARTBEAT missed (1/3) from leader node4
+19:37:43.975 node0 HEARTBEAT missed (1/3) from leader node4
+19:37:44.007 node2 HEARTBEAT missed (1/3) from leader node4
+19:37:44.023 node1 HEARTBEAT missed (1/3) from leader node4
+19:37:44.087 node3 HEARTBEAT missed (1/3) from leader node4
+19:37:45.991 node0 HEARTBEAT missed (2/3) from leader node4
+19:37:46.021 node2 HEARTBEAT missed (2/3) from leader node4
+19:37:46.036 node1 HEARTBEAT missed (2/3) from leader node4
+19:37:46.112 node3 HEARTBEAT missed (2/3) from leader node4
+19:37:48.021 node0 HEARTBEAT missed (3/3) from leader node4
+19:37:48.025 node0 LEADER node4 PRESUMED DEAD -> starting election
+19:37:48.032 node0 ELECTION started
+19:37:48.036 node2 HEARTBEAT missed (3/3) from leader node4
+19:37:48.039 node0 SEND ELECTION -> node1
+19:37:48.042 node2 LEADER node4 PRESUMED DEAD -> starting election
+19:37:48.051 node1 HEARTBEAT missed (3/3) from leader node4
+19:37:48.054 node2 ELECTION started
+19:37:48.057 node1 LEADER node4 PRESUMED DEAD -> starting election
+19:37:48.069 node2 SEND ELECTION -> node3
+19:37:48.065 node1 RECV ELECTION <- node0
+19:37:48.080 node1 SEND OK -> node0
+19:37:48.080 node1 ELECTION started
+19:37:48.091 node3 RECV ELECTION <- node2
+19:37:48.095 node1 SEND ELECTION -> node2
+19:37:48.100 node0 RECV OK <- node1
+19:37:48.107 node0 SEND ELECTION -> node2
+19:37:48.116 node3 SEND OK -> node2
+19:37:48.160 node3 HEARTBEAT missed (3/3) from leader node4
+19:37:48.169 node2 RECV ELECTION <- node1
+19:37:48.204 node3 LEADER node4 PRESUMED DEAD -> starting election
+19:37:48.220 node3 ELECTION started
+19:37:48.227 node2 RECV OK <- node3
+19:37:48.243 node2 RECV ELECTION <- node0
+19:37:48.243 node2 SEND OK -> node1
+19:37:48.252 node3 SEND ELECTION -> node4
+19:37:48.257 node2 SEND ELECTION -> node4
+19:37:48.258 node2 SEND OK -> node0
+19:37:48.281 node1 RECV OK <- node2
+19:37:48.285 node0 RECV OK <- node2
+19:37:48.287 node1 SEND ELECTION -> node3
+19:37:48.301 node0 SEND ELECTION -> node3
+19:37:48.316 node3 RECV ELECTION <- node1
+19:37:48.327 node3 RECV ELECTION <- node0
+19:37:48.330 node3 SEND OK -> node1
+19:37:48.336 node3 SEND OK -> node0
+19:37:48.354 node0 RECV OK <- node3
+19:37:48.354 node1 RECV OK <- node3
+19:37:48.360 node0 SEND ELECTION -> node4
+19:37:48.361 node1 SEND ELECTION -> node4
+19:37:49.279 node3 NO ANSWER <- node4
+19:37:49.295 node2 NO ANSWER <- node4
+19:37:49.287 node3 I AM LEADER (no higher node answered)
+19:37:49.300 node3 SEND COORDINATOR -> node0
+19:37:49.362 node0 RECV COORDINATOR <- node3
+19:37:49.367 node0 leader is now node3
+19:37:49.372 node1 NO ANSWER <- node4
+19:37:49.371 node3 SEND COORDINATOR -> node1
+19:37:49.387 node0 NO ANSWER <- node4
+19:37:49.493 node1 RECV COORDINATOR <- node3
+19:37:49.500 node1 leader is now node3
+19:37:49.509 node3 SEND COORDINATOR -> node2
+19:37:49.637 node2 RECV COORDINATOR <- node3
+19:37:49.656 node2 leader is now node3
+19:37:49.669 node3 SEND COORDINATOR -> node4
+19:37:50.690 node3 NO ANSWER <- node4
+19:40:32.077 node1 HEARTBEAT missed (1/3) from leader node3
+19:40:32.266 node2 HEARTBEAT missed (1/3) from leader node3
+19:40:32.342 node0 HEARTBEAT missed (1/3) from leader node3
+19:40:34.251 node1 HEARTBEAT missed (2/3) from leader node3
